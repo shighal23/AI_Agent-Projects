@@ -1,0 +1,7 @@
+streamlit
+groq
+sympy
+pandas
+numpy
+requests
+python-dotenv
